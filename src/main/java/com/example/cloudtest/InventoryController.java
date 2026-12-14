@@ -14,11 +14,6 @@ public class InventoryController {
     public InventoryController(InventoryRepo repository) {
         this.repository = repository;
     }
-    
-    @GetMapping("/")
-    public String home() {
-        return "redirect:/items";
-    }
 
     @GetMapping
     public String inventory(Model model) {
